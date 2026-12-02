@@ -1,1 +1,13 @@
+plugins { id 'com.android.application' }
 
+android {
+    namespace 'com.taha.controlcenterhonor'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.taha.controlcenterhonor'
+        minSdk 26
+        targetSdk 35
+        versionCode 8
+        versionName '0.8-liquid-glass'
+    }
+}
